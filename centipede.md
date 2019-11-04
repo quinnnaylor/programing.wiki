@@ -128,14 +128,32 @@ moveEnemies
 // if touching player then set gamerun to false 
 
  
-
- 
-
 colorRect 
 
 // draws rectangle gets x,y,w,h, color  
 
- relivant implications
-copyright- i have copyrighted material
 
+
+
+ **relevant implications**
+
+
+> describe 2 relevant implications)
+
+-Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
+
+-usability = making sure that the game is simple to use so that the users don't get confused or stuck
  
+
+> explaining 2 relevant implications 
+
+-Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
+
+-usability = this is to ensure that the user can easily use the game and not needing to use much brain power to use it
+
+
+> Addressing 2 relevant implications 
+
+-Functionality = I provided and written instructions alongside the game Canvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+
+-usability = i provided the user with 3 keys to use ensuring that the game can run smoothly. i tested the game myself to make sure that the game was simple and easy to use. 
